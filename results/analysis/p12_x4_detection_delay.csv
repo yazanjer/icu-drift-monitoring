@@ -1,0 +1,5 @@
+model,signal,delay_mean,delay_std,frac_never
+lgbm,alarm_exp,4.3,1.7501879598308412,0.0
+lgbm,alarm_in,4.5,0.9459053029269171,0.0
+lr,alarm_exp,5.35,2.7582412397834433,0.0
+lr,alarm_in,4.05,1.050062654772261,0.0
